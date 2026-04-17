@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const Task1Screen(), // Change to Task2Screen() to test Task 2
+      home: const Task2Screen(), // Change to Task2Screen() to test Task 2
     );
   }
 }
